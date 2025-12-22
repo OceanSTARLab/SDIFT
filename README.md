@@ -120,8 +120,8 @@ The project is mainly built with **pytorch 2.3.0** under **python 3.10**. The de
 
 ## Instructions:
 1. Clone this repository.
-2. To play with the model quickly, we offer several notebooks at `notebook`(on activate matter data)
-3. The project primarily consists of three `.py` files, **which should be executed in the following order:** 
+2. **To play with the model quickly, we offer demos at `notebook`(on activate matter data)**
+3. If you want to custom the project to your own data, please execute the python scripts in the following order:
 
 - **`train_FTM.py`**  
   Trains the Functional Tucker Model using physical data and outputs shared latent functions along with batches of core tensors.
@@ -135,38 +135,31 @@ The project is mainly built with **pytorch 2.3.0** under **python 3.10**. The de
 
 4. Tune the (hyper)parameters of model in the corresponding `.py` file.
 5. To apply the model on your own dataset, please follow the  `preprocessing_data.py` file to process the raw data into appropriate format.
-6. GPU choice: the models are run on CPU by default, but you can change the device to CPU by modifying the `device` in the correponding file
+6. GPU choice: the models are run on CPU by default, but you can change the device to CPU by modifying the `device` in the correponding file.
 
 
-<!-- ## Data
+ ## Data Preparation
 
-We offer the **raw data**,  **processed data** and **processed scripts** for all three datasets used in paper. Given the large size of  *Solar-Power* and *Uber-Move*, we put them in the [google drive](https://drive.google.com/drive/folders/1KtxKwGaUAFnKWXwjUzjZ64hmYlda2Qtl?usp=sharing).
+We offer the **raw data** for all three datasets used in paper. 
 
-- Traffic-Guangzhou: [raw data](https://github.com/xuangu-fang/BayOTIDE/blob/master/data/raw/tensor.mat), [processed scripts](https://github.com/xuangu-fang/BayOTIDE/blob/master/data/process_script/data_process_guangzhou.ipynb), and [processed data](https://github.com/xuangu-fang/BayOTIDE/tree/master/data/guangzhou) 
+- Supernova Explosion: [raw data](https://polymathic-ai.org/the_well/datasets/supernova_explosion_64/)
 
-- Solar-Power: [raw data](https://drive.google.com/drive/folders/1KtxKwGaUAFnKWXwjUzjZ64hmYlda2Qtl?usp=sharing), [processed scripts](https://github.com/xuangu-fang/BayOTIDE/blob/master/data/process_script/data_process_solor.ipynb), and [processed data](https://drive.google.com/drive/folders/1KtxKwGaUAFnKWXwjUzjZ64hmYlda2Qtl?usp=sharing) 
+- Ocean Sound Speed: [raw data](https://ncss.hycom.org/thredds/catalog.html)
 
-- Uber-Move: [raw data](https://drive.google.com/drive/folders/1KtxKwGaUAFnKWXwjUzjZ64hmYlda2Qtl?usp=sharing), [processed scripts](https://github.com/xuangu-fang/BayOTIDE/blob/master/data/process_script/data_process_uber.ipynb), and [processed data](https://drive.google.com/drive/folders/1KtxKwGaUAFnKWXwjUzjZ64hmYlda2Qtl?usp=sharing) 
-
-
-The code for generating the synthetic data is also provided in the [notebook]( https://github.com/xuangu-fang/BayOTIDE/blob/master/data/process_script/gen_simu.ipynb).
-
-
-If you wanna customize your own data to play the model, please follow the notebooks in `data/process_script/`. -->
+- Active Matter: [raw data](https://polymathic-ai.org/the_well/datasets/active_matter/)
 
 
 
 ## Citing SDIFT
 > 🌟 If you find this resource helpful, please consider to star this repository and cite our research:
 ```tex
-@misc{chen2025SDIFT,
-      title={Generating Full-field Evolution of Physical Dynamics from Irregular Sparse Observations}, 
-      author={Panqi Chen and Yifan Sun and Lei Cheng and Yang Yang and Weichang Li and Yang Liu and Weiqing Liu and Jiang Bian and Shikai Fang},
-      year={2025},
-      eprint={2505.09284},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2505.09284}, 
+@inproceedings{
+chen2025generating,
+title={Generating Full-field Evolution of Physical Dynamics from Irregular Sparse Observations},
+author={Panqi Chen and Yifan Sun and Lei Cheng and Yang Yang and Weichang Li and Yang Liu and Weiqing Liu and Jiang Bian and Shikai Fang},
+booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+year={2025},
+url={https://openreview.net/forum?id=5d83SyLm0Z}
 }
 ```
 In case of any questions, bugs, suggestions or improvements, please feel free to open an issue.
