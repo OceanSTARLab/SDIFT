@@ -120,8 +120,8 @@ The project is mainly built with **pytorch 2.3.0** under **python 3.10**. The de
 
 ## Instructions:
 1. Clone this repository.
-2. **To play with the model quickly, we offer demos at `notebook`(on activate matter data)**
-3. If you want to custom the project to your own data, please execute the python scripts in the following order:
+2. **To play with the model quickly on MPDPS, we provide a Jupyter notebook at `notebook/demo_fast_test_active_matter.ipynb`, demonstrated on the Active Matter dataset.**
+3. If you want to customize the project for your own data, please run the Python scripts in the following order:
 
 - **`train_FTM.py`**  
   Trains the Functional Tucker Model using physical data and outputs shared latent functions along with batches of core tensors.
