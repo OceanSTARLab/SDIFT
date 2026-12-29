@@ -19,8 +19,9 @@ class PDEDataPreprocesser_3D_large_data():
         self.shape = self.full_data.shape # B*T*H*W*D
         self.name = data_name
         self.tr_num = tr_num
-        self.indices_tr = np.random.permutation(self.shape[0])[:self.tr_num]
-        self.indices_te = np.random.permutation(self.shape[0])[self.tr_num:]
+        temp_list = np.random.permutation(self.shape[0])
+        self.indices_tr = temp_list[:self.tr_num]
+        self.indices_te = temp_list[self.tr_num:]
 
 
     def create_mask(self, shape, r):
